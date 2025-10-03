@@ -1,0 +1,552 @@
+{
+    "2025": [
+        {
+            "date": "1 Jan",
+            "day": "Wed",
+            "holiday": "New Year's Day"
+        },
+        {
+            "date": "29 Jan",
+            "day": "Wed",
+            "holiday": "Chinese New Year"
+        },
+        {
+            "date": "30 Jan",
+            "day": "Thu",
+            "holiday": "Chinese New Year Holiday"
+        },
+        {
+            "date": "11 Feb",
+            "day": "Tue",
+            "holiday": "Thaipusam"
+        },
+        {
+            "date": "18 Mar",
+            "day": "Tue",
+            "holiday": "Nuzul Al-Quran"
+        },
+        {
+            "date": "31 Mar",
+            "day": "Mon",
+            "holiday": "Hari Raya Aidilfitri"
+        },
+        {
+            "date": "1 Apr",
+            "day": "Tue",
+            "holiday": "Hari Raya Aidilfitri Holiday"
+        },
+        {
+            "date": "1 May",
+            "day": "Thu",
+            "holiday": "Labour Day"
+        },
+        {
+            "date": "12 May",
+            "day": "Mon",
+            "holiday": "Wesak Day"
+        },
+        {
+            "date": "2 Jun",
+            "day": "Mon",
+            "holiday": "Agong's Birthday"
+        },
+        {
+            "date": "7 Jun",
+            "day": "Sat",
+            "holiday": "Hari Raya Haji"
+        },
+        {
+            "date": "27 Jun",
+            "day": "Fri",
+            "holiday": "Awal Muharram"
+        },
+        {
+            "date": "7 Jul",
+            "day": "Mon",
+            "holiday": "Georgetown World Heritage City Day"
+        },
+        {
+            "date": "12 Jul",
+            "day": "Sat",
+            "holiday": "Penang Governor's Birthday"
+        },
+        {
+            "date": "31 Aug",
+            "day": "Sun",
+            "holiday": "Merdeka Day"
+        },
+        {
+            "date": "1 Sep",
+            "day": "Mon",
+            "holiday": "Merdeka Day Holiday"
+        },
+        {
+            "date": "5 Sep",
+            "day": "Fri",
+            "holiday": "Prophet Muhammad's Birthday"
+        },
+        {
+            "date": "16 Sep",
+            "day": "Tue",
+            "holiday": "Malaysia Day"
+        },
+        {
+            "date": "20 Oct",
+            "day": "Mon",
+            "holiday": "Deepavali"
+        },
+        {
+            "date": "25 Dec",
+            "day": "Thu",
+            "holiday": "Christmas Day"
+        }
+    ],
+    "2026": [
+        {
+            "date": "1 Jan",
+            "day": "Thu",
+            "holiday": "New Year's Day"
+        },
+        {
+            "date": "1 Feb",
+            "day": "Sun",
+            "holiday": "Thaipusam"
+        },
+        {
+            "date": "2 Feb",
+            "day": "Mon",
+            "holiday": "Thaipusam Holiday"
+        },
+        {
+            "date": "17 Feb",
+            "day": "Tue",
+            "holiday": "Chinese New Year"
+        },
+        {
+            "date": "18 Feb",
+            "day": "Wed",
+            "holiday": "Chinese New Year Holiday"
+        },
+        {
+            "date": "7 Mar",
+            "day": "Sat",
+            "holiday": "Nuzul Al-Quran"
+        },
+        {
+            "date": "21 Mar",
+            "day": "Sat",
+            "holiday": "Hari Raya Aidilfitri"
+        },
+        {
+            "date": "22 Mar",
+            "day": "Sun",
+            "holiday": "Hari Raya Aidilfitri Holiday"
+        },
+        {
+            "date": "23 Mar",
+            "day": "Mon",
+            "holiday": "Hari Raya Aidilfitri Holiday"
+        },
+        {
+            "date": "1 May",
+            "day": "Fri",
+            "holiday": "Labour Day"
+        },
+        {
+            "date": "27 May",
+            "day": "Wed",
+            "holiday": "Hari Raya Haji"
+        },
+        {
+            "date": "31 May",
+            "day": "Sun",
+            "holiday": "Wesak Day"
+        },
+        {
+            "date": "1 Jun",
+            "day": "Mon",
+            "holiday": "Agong's Birthday"
+        },
+        {
+            "date": "1 Jun",
+            "day": "Mon",
+            "holiday": "Wesak Day Holiday"
+        },
+        {
+            "date": "17 Jun",
+            "day": "Wed",
+            "holiday": "Awal Muharram"
+        },
+        {
+            "date": "7 Jul",
+            "day": "Tue",
+            "holiday": "Georgetown World Heritage City Day"
+        },
+        {
+            "date": "11 Jul",
+            "day": "Sat",
+            "holiday": "Penang Governor's Birthday"
+        },
+        {
+            "date": "25 Aug",
+            "day": "Tue",
+            "holiday": "Prophet Muhammad's Birthday"
+        },
+        {
+            "date": "31 Aug",
+            "day": "Mon",
+            "holiday": "Merdeka Day"
+        },
+        {
+            "date": "16 Sep",
+            "day": "Wed",
+            "holiday": "Malaysia Day"
+        },
+        {
+            "date": "8 Nov",
+            "day": "Sun",
+            "holiday": "Deepavali"
+        },
+        {
+            "date": "9 Nov",
+            "day": "Mon",
+            "holiday": "Deepavali Holiday"
+        },
+        {
+            "date": "25 Dec",
+            "day": "Fri",
+            "holiday": "Christmas Day"
+        }
+    ],
+    "2027": [
+        {
+            "date": "1 Jan",
+            "day": "Fri",
+            "holiday": "New Year's Day"
+        },
+        {
+            "date": "22 Jan",
+            "day": "Fri",
+            "holiday": "Thaipusam"
+        },
+        {
+            "date": "6 Feb",
+            "day": "Sat",
+            "holiday": "Chinese New Year"
+        },
+        {
+            "date": "7 Feb",
+            "day": "Sun",
+            "holiday": "Chinese New Year Holiday"
+        },
+        {
+            "date": "8 Feb",
+            "day": "Mon",
+            "holiday": "Chinese New Year Holiday"
+        },
+        {
+            "date": "24 Feb",
+            "day": "Wed",
+            "holiday": "Nuzul Al-Quran"
+        },
+        {
+            "date": "10 Mar",
+            "day": "Wed",
+            "holiday": "Hari Raya Aidilfitri"
+        },
+        {
+            "date": "11 Mar",
+            "day": "Thu",
+            "holiday": "Hari Raya Aidilfitri Holiday"
+        },
+        {
+            "date": "1 May",
+            "day": "Sat",
+            "holiday": "Labour Day"
+        },
+        {
+            "date": "17 May",
+            "day": "Mon",
+            "holiday": "Hari Raya Haji"
+        },
+        {
+            "date": "20 May",
+            "day": "Thu",
+            "holiday": "Wesak Day"
+        },
+        {
+            "date": "6 Jun",
+            "day": "Sun",
+            "holiday": "Awal Muharram"
+        },
+        {
+            "date": "7 Jun",
+            "day": "Mon",
+            "holiday": "Agong's Birthday"
+        },
+        {
+            "date": "7 Jun",
+            "day": "Mon",
+            "holiday": "Awal Muharram Holiday"
+        },
+        {
+            "date": "7 Jul",
+            "day": "Wed",
+            "holiday": "Georgetown World Heritage City Day"
+        },
+        {
+            "date": "10 Jul",
+            "day": "Sat",
+            "holiday": "Penang Governor's Birthday"
+        },
+        {
+            "date": "15 Aug",
+            "day": "Sun",
+            "holiday": "Prophet Muhammad's Birthday"
+        },
+        {
+            "date": "16 Aug",
+            "day": "Mon",
+            "holiday": "Prophet Muhammad's Birthday Holiday"
+        },
+        {
+            "date": "31 Aug",
+            "day": "Tue",
+            "holiday": "Merdeka Day"
+        },
+        {
+            "date": "16 Sep",
+            "day": "Thu",
+            "holiday": "Malaysia Day"
+        },
+        {
+            "date": "28 Oct",
+            "day": "Thu",
+            "holiday": "Deepavali"
+        },
+        {
+            "date": "25 Dec",
+            "day": "Sat",
+            "holiday": "Christmas Day"
+        }
+    ],
+    "2024": [
+        {
+            "date": "1 Jan",
+            "day": "Mon",
+            "holiday": "New Year's Day"
+        },
+        {
+            "date": "25 Jan",
+            "day": "Thu",
+            "holiday": "Thaipusam"
+        },
+        {
+            "date": "10 Feb",
+            "day": "Sat",
+            "holiday": "Chinese New Year"
+        },
+        {
+            "date": "11 Feb",
+            "day": "Sun",
+            "holiday": "Chinese New Year Holiday"
+        },
+        {
+            "date": "12 Feb",
+            "day": "Mon",
+            "holiday": "Chinese New Year Holiday"
+        },
+        {
+            "date": "28 Mar",
+            "day": "Thu",
+            "holiday": "Nuzul Al-Quran"
+        },
+        {
+            "date": "10 Apr",
+            "day": "Wed",
+            "holiday": "Hari Raya Aidilfitri"
+        },
+        {
+            "date": "11 Apr",
+            "day": "Thu",
+            "holiday": "Hari Raya Aidilfitri Holiday"
+        },
+        {
+            "date": "1 May",
+            "day": "Wed",
+            "holiday": "Labour Day"
+        },
+        {
+            "date": "22 May",
+            "day": "Wed",
+            "holiday": "Wesak Day"
+        },
+        {
+            "date": "3 Jun",
+            "day": "Mon",
+            "holiday": "Agong's Birthday"
+        },
+        {
+            "date": "17 Jun",
+            "day": "Mon",
+            "holiday": "Hari Raya Haji"
+        },
+        {
+            "date": "7 Jul",
+            "day": "Sun",
+            "holiday": "Georgetown World Heritage City Day"
+        },
+        {
+            "date": "7 Jul",
+            "day": "Sun",
+            "holiday": "Awal Muharram"
+        },
+        {
+            "date": "8 Jul",
+            "day": "Mon",
+            "holiday": "Awal Muharram Holiday"
+        },
+        {
+            "date": "9 Jul",
+            "day": "Tue",
+            "holiday": "Georgetown World Heritage City Holiday"
+        },
+        {
+            "date": "13 Jul",
+            "day": "Sat",
+            "holiday": "Penang Governor's Birthday"
+        },
+        {
+            "date": "31 Aug",
+            "day": "Sat",
+            "holiday": "Merdeka Day"
+        },
+        {
+            "date": "16 Sep",
+            "day": "Mon",
+            "holiday": "Prophet Muhammad's Birthday"
+        },
+        {
+            "date": "16 Sep",
+            "day": "Mon",
+            "holiday": "Malaysia Day"
+        },
+        {
+            "date": "31 Oct",
+            "day": "Thu",
+            "holiday": "Deepavali"
+        },
+        {
+            "date": "25 Dec",
+            "day": "Wed",
+            "holiday": "Christmas Day"
+        }
+    ],
+    "2028": [
+        {
+            "date": "1 Jan",
+            "day": "Wed",
+            "holiday": "New Year's Day"
+        },
+        {
+            "date": "29 Jan",
+            "day": "Wed",
+            "holiday": "Chinese New Year"
+        },
+        {
+            "date": "30 Jan",
+            "day": "Thu",
+            "holiday": "Chinese New Year Holiday"
+        },
+        {
+            "date": "11 Feb",
+            "day": "Tue",
+            "holiday": "Thaipusam"
+        },
+        {
+            "date": "18 Mar",
+            "day": "Tue",
+            "holiday": "Nuzul Al-Quran"
+        },
+        {
+            "date": "31 Mar",
+            "day": "Mon",
+            "holiday": "Hari Raya Aidilfitri"
+        },
+        {
+            "date": "1 Apr",
+            "day": "Tue",
+            "holiday": "Hari Raya Aidilfitri Holiday"
+        },
+        {
+            "date": "1 May",
+            "day": "Thu",
+            "holiday": "Labour Day"
+        },
+        {
+            "date": "12 May",
+            "day": "Mon",
+            "holiday": "Wesak Day"
+        },
+        {
+            "date": "2 Jun",
+            "day": "Mon",
+            "holiday": "Agong's Birthday"
+        },
+        {
+            "date": "7 Jun",
+            "day": "Sat",
+            "holiday": "Hari Raya Haji"
+        },
+        {
+            "date": "27 Jun",
+            "day": "Fri",
+            "holiday": "Awal Muharram"
+        },
+        {
+            "date": "7 Jul",
+            "day": "Mon",
+            "holiday": "Georgetown World Heritage City Day"
+        },
+        {
+            "date": "12 Jul",
+            "day": "Sat",
+            "holiday": "Penang Governor's Birthday"
+        },
+        {
+            "date": "31 Aug",
+            "day": "Sun",
+            "holiday": "Merdeka Day"
+        },
+        {
+            "date": "1 Sep",
+            "day": "Mon",
+            "holiday": "Merdeka Day Holiday"
+        },
+        {
+            "date": "5 Sep",
+            "day": "Fri",
+            "holiday": "Prophet Muhammad's Birthday"
+        },
+        {
+            "date": "15 Sep",
+            "day": "Mon",
+            "holiday": "Malaysia Day Holiday"
+        },
+        {
+            "date": "16 Sep",
+            "day": "Tue",
+            "holiday": "Malaysia Day"
+        },
+        {
+            "date": "20 Oct",
+            "day": "Mon",
+            "holiday": "Deepavali"
+        },
+        {
+            "date": "25 Dec",
+            "day": "Thu",
+            "holiday": "Christmas Day"
+        }
+    ]
+}
