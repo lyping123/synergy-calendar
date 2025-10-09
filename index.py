@@ -23,6 +23,7 @@ center_align = Alignment(horizontal="center", vertical="center")
 break_fill=PatternFill(start_color="90EE90", end_color="90EE90", fill_type="solid")
 exam_fill=PatternFill(start_color="ADD8E6", end_color="ADD8E6", fill_type="solid")
 internship_fill=PatternFill(start_color="0000FF", end_color="0000FF", fill_type="solid")
+year_end_break_fill=PatternFill(start_color="DDA0DD", end_color="DDA0DD", fill_type="solid")
 
 # Border style
 thin_border = Border(
@@ -63,7 +64,7 @@ sesmesters=[
 
 
 holiday_fill = PatternFill(start_color="FFFF00", end_color="FFFF00", fill_type="solid")
-
+year_end_holiday=set()
 # Constants
 weekdays = ['M', 'T', 'W', 'T', 'F', 'S', 'S']
 months = [calendar.month_name[i] for i in range(1, 13)]
@@ -169,6 +170,7 @@ def write_month_block(ws, month, start_row, start_col, year,str_start_date,str_e
             internship_days.add(start)
             start += timedelta(days=1)
     
+    year_end_holiday=year_end_break(year)
     
     
     for day in month_days:
@@ -199,6 +201,8 @@ def write_month_block(ws, month, start_row, start_col, year,str_start_date,str_e
                             cell_day.fill = exam_fill
                         elif current_date in internship_days:
                             cell_day.fill = internship_fill
+                        elif current_date in year_end_holiday:
+                            cell_day.fill = year_end_break_fill
                     # add break and exam period
                     
                     
@@ -227,6 +231,9 @@ def write_month_block(ws, month, start_row, start_col, year,str_start_date,str_e
                     cell_day_last.fill = exam_fill
                 elif current_date in internship_days:
                     cell_day_last.fill = internship_fill
+                elif current_date in year_end_holiday:
+                    cell_day_last.fill = year_end_break_fill
+                
             
         current_row += 1
     
@@ -239,23 +246,77 @@ def write_month_block(ws, month, start_row, start_col, year,str_start_date,str_e
     
     return
 
+def year_end_break(year):
+    year_end_date=datetime.strptime(f"{year+1}", "%Y")-relativedelta(days=14)
+    week_day=year_end_date.weekday()
+    holiday=14
+    if week_day==0:
+        new_break_date=year_end_date
+    elif week_day==1:
+        new_break_date=year_end_date-timedelta(days=1)
+    elif week_day==2:
+        new_break_date=year_end_date-timedelta(days=2)
+        holiday=12
+    elif week_day==3:
+        new_break_date=year_end_date+timedelta(days=4)
+        holiday=14
+    elif week_day==4:
+        new_break_date=year_end_date+timedelta(days=3)
+        holiday=14
+    elif week_day==5:
+        new_break_date=year_end_date+timedelta(days=2)
+        holiday=14
+    elif week_day==6:
+        new_break_date=year_end_date+timedelta(days=1)
+        holiday=14
+    
+    
+    for i in range(1,holiday):
+        year_end_holiday.add(new_break_date)
+        new_break_date+=relativedelta(days=1)
+    
+    return year_end_holiday
+    
+
 def highlight_sesmester(start_date="2025-05-02"):
     sesmester_break=[]
     sesmesters_exam=[]
     sesmesters_intership=[]
     
     s_date=datetime.strptime(start_date, "%Y-%m-%d")
+    
+    
     for i,ses in enumerate(sesmesters):
         semester_date=s_date
         date_after_six_month = semester_date + relativedelta(months=6)
         s_date=date_after_six_month
+        year_pre=s_date.year
+        
+        dec_10 = datetime.strptime(f"{year_pre-1}-12-10", "%Y-%m-%d")
+        jan_15 = datetime.strptime(f"{year_pre}-01-15", "%Y-%m-%d")
+        no_ses_break=1
+        if dec_10 <= s_date <= jan_15:
+            no_ses_break=0
+        
         if i<=2:
-            exam_date,break_date=period_count(date_after_six_month,ses["exam_week"],ses["break_week"])
+            exam_date,break_date=period_count(date_after_six_month,ses["exam_week"],ses["break_week"],no_ses_break)
+            
             sesmester_break.append({
                 "start_date":break_date,
-                "end_date":break_date+relativedelta(days=7*ses["break_week"]),
+                "end_date":break_date+relativedelta(days=7*ses["break_week"] *no_ses_break),
             })
             
+            dec_18=datetime.strptime(f"{year_pre-1}-12-18", "%Y-%m-%d")
+            dec_31=datetime.strptime(f"{year_pre-1}-12-31", "%Y-%m-%d")
+            
+            
+            
+            # start_year_end_break = next(iter(year_end_holiday)) if year_end_holiday else None
+           
+            if dec_18<=exam_date<=dec_31:
+                exam_date-=relativedelta(days=7)
+            
+            # print(start_year_end_break)
             sesmesters_exam.append({
                 "start_date":exam_date,
                 "end_date":exam_date+relativedelta(days=7*ses["exam_week"]),
@@ -278,8 +339,8 @@ def highlight_sesmester(start_date="2025-05-02"):
    
         
         
-def period_count(start_date, period_exam, period_break):
-    break_date = start_date - relativedelta(days=7 * period_break)
+def period_count(start_date, period_exam, period_break,no_ses_break):
+    break_date = start_date - relativedelta(days=7 * period_break*no_ses_break)
     break_date = align_to_monday(break_date)
 
     exam_date = break_date - relativedelta(days=7 * period_exam)
@@ -384,7 +445,10 @@ def exam_detail_list(ws,start_row,start_col,str_start_date,str_end_date):
             ws.cell(row=start_row+2,column=start_col,value=cell_exam)
             start_date = sesmester_break[i-1].get("start_date")
             end_date = sesmester_break[i-1].get("end_date")
-            cell_break = f"{start_date.strftime('%d %b %Y').upper()} - {end_date.strftime('%d %b %Y').upper()} Semester Break"
+            if start_date==end_date:
+                cell_break = f""
+            else:
+                cell_break = f"{start_date.strftime('%d %b %Y').upper()} - {end_date.strftime('%d %b %Y').upper()} Semester Break"
             ws.cell(row=start_row+3,column=start_col,value=cell_break)
             
             
@@ -398,6 +462,10 @@ def exam_detail_list(ws,start_row,start_col,str_start_date,str_end_date):
             ws.cell(row=start_row+2,column=start_col,value=cell_exam)
             start_date = sesmester_break[i-1].get("start_date")
             end_date = sesmester_break[i-1].get("end_date")
+            if start_date==end_date:
+                cell_break = f""
+            else:
+                cell_break = f"{start_date.strftime('%d %b %Y').upper()} - {end_date.strftime('%d %b %Y').upper()} Semester Break"
             cell_break = f"{start_date.strftime('%d %b %Y').upper()} - {end_date.strftime('%d %b %Y').upper()} Semester Break"
             ws.cell(row=start_row+3,column=start_col,value=cell_break)
             
@@ -411,7 +479,11 @@ def exam_detail_list(ws,start_row,start_col,str_start_date,str_end_date):
             ws.cell(row=start_row+2,column=start_col,value=cell_exam)
             start_date = sesmester_break[i-1].get("start_date")
             end_date = sesmester_break[i-1].get("end_date")
-            cell_break = f"{start_date.strftime('%d %b %Y').upper()} - {end_date.strftime('%d %b %Y').upper()} Semester Break"
+            if start_date==end_date:
+                cell_break = f""
+            else:
+                cell_break = f"{start_date.strftime('%d %b %Y').upper()} - {end_date.strftime('%d %b %Y').upper()} Semester Break"
+            
             ws.cell(row=start_row+3,column=start_col,value=cell_break)
         elif i==4:
             start_date = sesmesters_intership[0].get("start_date")
@@ -518,7 +590,6 @@ def create_new_workbook(str_start_date="2025-05-02",str_end_date="2027-05-02",ba
     os.startfile(f"Calendar_{batch}_{start_year}_{end_year}_Output.xlsx")
     
 def generate_calendar():
-    
     s_date=start_date.get()
     e_date=end_date.get()
     create_new_workbook(s_date,e_date,batch.get())
